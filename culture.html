@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culture</title>
+    <style>
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:whitesmoke;
+    color:black;
+    background-image: linear-gradient(to bottom, orange, white, green);
+
+}
+nav {
+    background-color: rgb(54, 51, 51);
+    padding: 10px 0;
+    position: sticky;
+    top: 0px;
+}
+
+nav ul { 
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.5s;
+}
+
+nav ul li a:hover {
+    text-decoration: wavy;
+    background-color: rgb(185, 73, 222);
+    font-size: 20px;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+.gallery {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+.main img{
+    width: 400px;
+    height: 250px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0.3);
+}
+img {
+        transition: 0.5;
+      }
+      img:hover {
+        animation: zoom 0.5s infinite alternate;
+        z-index: 0;
+      }
+      @keyframes zoom {
+        0% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.05);
+        }
+        100% {
+          transform: scale(1);
+        }
+    }
+footer {
+    background-color: rgb(48, 46, 46);
+    color: white;
+    text-align: center;
+    padding: 20px 0px;
+    text-decoration: none;
+}
+
+footer a {
+    color: orange;
+    font-weight: 600;
+    transition: 0.5s;
+}
+footer a:hover {
+        text-decoration: line-through;
+        background-color: black;
+        font-size: 20px;
+        transition:0.7s;
+}
+section {
+    padding: 40px;
+    text-align: center;
+}
+.maindiv{
+    display: flex;
+    justify-content:center;
+}
+.maindiv th{
+    background-color: rosybrown;
+}
+.maindiv td{
+    background-color: cornflowerblue;
+}
+td:hover{
+    background-color: rgb(163, 199, 233);
+    font-size: 20px;
+}
+th:hover{
+    background-color: rgb(245, 195, 195);
+    font-size: 20px;
+}
+@media (max-width: 600px) {
+            nav ul {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav ul li {
+                margin: 10px 0;
+            }
+
+            .main img {
+                width: 90%;
+                height: auto;
+                margin: 10px 0;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            .maindiv {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            table {
+                width: 90%;
+            }
+
+            td, th {
+                font-size: 14px;
+                padding: 8px;
+            }
+
+            footer {
+                padding: 10px;
+                font-size: 14px;
+            }
+            h2,h3,h4{
+                background-color: aqua;
+                border-radius: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="./index.html" target="_blank">Home</a></li>
+            <li><a href="./culture.html" target="_blank">Culture</a></li>
+            <li><a href="./landmark.html" target="_blank">Landmarks</a></li>
+            <li><a href="./cuisine.html" target="_blank">Cuisine</a></li>
+            <li><a href="./contactus.html" target="_blank">Contact Us</a></li>
+        </ul>
+    </nav>
+<section class="main">
+        <h2>Indian culture</h2>
+    <p>Discover the rich and diverse Culture of india. a  land of unity in diversity:</p>
+    <h3>Festivals</h3>
+    <p>India celebrates a variety of festivals that reflect its rich culture heritage and religious diversity:</p>
+        <li><b><span style="background-color: yellow;">Diwali:</span></b>Festival of Lights,symbolising the victory of light over darkness.</li>
+        <li><b>Holi:</b>Festival of Colors,Celebrating love and the arrival of spring.</li>
+        <li><b>Eid:</b>Festival of Harmony,marked by prayers,feasts,and charity.</li>
+        <li><b>Christmas:</b>Festival of Joy,Celebrating the birth of jesus christ.</li>
+    <img src="./diwali[1].jpg" alt="not found">
+    <p>Diwali-The festival of Lights</p>
+    <h3>Language</h3>
+    <p>India is linguisti trasour trore with 22 officially recognized languages and thousand of regional dialects.</p>
+    <h4>Popular languages In India</h4>
+</section>
+    <div class="maindiv">
+        <table border="1" cellspacing="0">
+            <tr align="center">
+                <th>Language</th>
+                <th>Region</th>
+            </tr>
+            <tr align="center">
+                <td>Hindi</td>
+                <td>North India</td>
+            </tr>
+            <tr align="center">
+                <td>Bengali</td>
+                <td>West Bengal</td>
+            </tr>
+            <tr align="center">
+                <td>Tamil</td>
+                <td>Tamilnadu</td>
+            </tr>
+            <tr align="center">
+                <td>Telugu</td>
+                <td>Andhra Pradesh</td>
+            </tr>
+        </table>
+    </div>
+    <section class="main">
+    <p>funfect</p>
+    <h3>Traditinal Attire</h3>
+    <p>Indian Traditional Clothing varietys by region,showcasting its cultural diversity:</p>
+        <li><b>Saree:</b>Elegant drape worn by women across india.</li>
+        <li><b>Kurta-Pajama:</b>confertable attire for men,popular in the north.</li>
+        <li><b>Lehenga:</b>A festive outfit for women,especially in Wedding.</li>
+        <li><b>Dhoti:</b>Traditional men's wear in southern and eastern India.</li>
+    <img src="./saree[1].jpg" alt="not found">
+    <p>Traditinal saree-Grace and Elegance</p>
+    </section>
+    <footer>
+    <p><a href="./index.html">&larr;Back to Home</a></p>
+    <p>Contact us at <i><a href="./contact.html">info@incredibileindia.com</a></i></p>
+    <p>&copy;2025 Inscredible India Project</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cuisine</title>
+    <style>
+        body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:whitesmoke;
+    color:black;
+    background-image: linear-gradient(to bottom, orange, white, green);
+}
+nav {
+    background-color: rgb(54, 51, 51);
+    padding: 10px 0;
+}
+
+nav ul { 
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.5s;
+}
+
+nav ul li a:hover {
+    text-decoration: wavy;
+    background-color: rgb(185, 73, 222);
+    font-size: 20px;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+footer {
+    background-color: rgb(48, 46, 46);
+    color: white;
+    text-align: center;
+    padding: 20px 0px;
+    text-decoration: none;
+}
+.maindiv{
+    text-align: center;
+}
+.maindiv img{
+    height: 250px;
+    width: 400px;
+    border-radius: 10px;
+    margin: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0.3);
+}
+img {
+        transition: 0.5;
+      }
+      img:hover {
+        animation: zoom 0.5s infinite alternate;
+        z-index: 0;
+      }
+      @keyframes zoom {
+        0% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.05);
+        }
+        100% {
+          transform: scale(1);
+        }
+    }
+footer a {
+    color: orange;
+    font-weight: 600;
+    transition: 0.5s;
+}
+footer a:hover {
+        text-decoration: line-through;
+        background-color: black;
+        font-size: 20px;
+        transition:0.7s;
+      }
+
+@media (max-width: 600px) {
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 0;
+}
+
+nav ul li {
+    display: block;
+    margin: 5px 0;
+}
+
+nav ul li a {
+    display: block;
+    padding: 8px 15px;
+    font-size: 16px;
+    width: 90%;
+    text-align: center;
+    background-color: #444;
+    border-radius: 5px;
+}
+
+.maindiv {
+    padding: 10px;
+    text-align: left;
+}
+
+.maindiv h2, 
+.maindiv h3, 
+.maindiv p, 
+.maindiv li {
+    font-size: 14px;
+    margin: 5px 10px;
+}
+
+.maindiv img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    margin: 10px 0;
+}
+
+footer {
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+footer a {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+audio {
+    width: 100%;
+}
+}
+
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="./index.html" target="_blank">Home</a></li>
+            <li><a href="./culture.html" target="_blank">Culture</a></li>
+            <li><a href="./landmark.html" target="_blank">Landmarks</a></li>
+            <li><a href="./cuisine.html" target="_blank">Cuisine</a></li>
+            <li><a href="./contactus.html" target="_blank">Contact Us</a></li>
+        </ul>
+    </nav>
+    <div class="maindiv">
+        <h2>Popular Indian Dishes</h2>
+    <p>Explorethe flavor of india through its diverse and rich culinary traditions</p>
+    <audio controls autoplay muted><source src="./htmlproject.mp3" type="audio/mp3"></audio>
+    <h3>North Indian Cuisine</h3>
+    <p>Noth india is known for its rich,aromatic,and flavorful Dishes often cooked with ghee and spices.</p>
+        <li><b>Biryani:</b>A Fragrent rich dish made with aromatic spices and meat or Vegetables.></li>
+        <li><b>Butter chicken:</b>A creame,tomato-based curry that's favourite worldwide.</li>
+        <li><b>Paneer Tikka:</b>Marinated paneer cubes grilled to perfection.</li>
+    <img src="./biryani[1].jpg" alt="Not found">
+    <p>Aromatic and flavourful Biryani</p>
+    <h3>South Indian Cuisine</h3>
+    <p>South Indian offers a wide array of Dishes with a perfect blend of spices and tangy flavors:</p>
+        <li><b>Mashala Dosha :</b>A crespy rice crepe stuffed with spicy potato filling.</li>
+        <li><b>Idli and Sambhar:</b>Soft RIce Cakes Served with a tangy lentil-based vegetable stew.</li>
+        <li><b>chettinad chicken:</b>A flery.flavourful chicken dish from Tamilnadu.</li>
+    <img src="./dosa[1].jpg" alt="not found">
+    <p>South Indian favourite:Mashala dosha</p>
+    <h3>Sweet Delights</h3>
+    <p>No indian meal is complete without indulging in some mouth-watering Desserts:</p>
+        <li><b>Gulab jamun:</b>Fried milk solids socked in sugar syrup.</li>
+        <li><b>Rasgulla:</b>Soft and spongy cheese balls in light sugar syrup.</li>
+        <li><b>Payasum:</b>A south indian desert made of milk,rice and jaggery.</li>
+    <img src="./gulab_jamun[1].jpg" alt="not found">
+    <p>Irresistible Gulab jamun.</p>
+    </div>
+<footer>
+<a href="./index.html">&lAarr;Back to Home</a>
+<p>Contact us at <i><a href="./contact.html">info@incredibileindia.com</a></i></p>
+<p>&copy; 2025 Incredible India Project. All rights reserved</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: whitesmoke;
+            color: black;
+            background-image: linear-gradient(to bottom, orange, white, green);
+        }
+
+        nav {
+            background-color: rgb(54, 51, 51);
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            padding: 0;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.5s;
+        }
+
+        nav ul li a:hover {
+            text-decoration: wavy;
+            background-color: rgb(185, 73, 222);
+            font-size: 20px;
+            transition: 0.5s;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 25px;
+            font-size: 14px;
+        }
+
+        input[type="radio"] {
+            width: auto;
+            margin-right: 5px;
+        }
+
+        input[type="submit"], button {
+            background-color: #28a745;
+            color: white;
+            padding: 10px;
+            border: none;
+            font-size: 16px;
+            border-radius: 10px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        button {
+            background-color: #e84454;
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 600px;
+            height: 400px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+            margin: 20px 0;
+        }
+
+        footer {
+            background-color: rgb(48, 46, 46);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        footer a {
+            color: orange;
+            font-weight: 600;
+            transition: 0.5s;
+        }
+
+        footer a:hover {
+            text-decoration: line-through;
+            background-color: black;
+            font-size: 20px;
+            transition: 0.7s;
+        }
+        @media (max-width: 480px) {
+            nav ul {
+                text-align: center;
+                padding-left: 10px;
+            }
+
+            nav ul li {
+                display: block;
+                margin: 5px 0;
+            }
+
+            form {
+                width: 95%;
+                padding: 10px;
+            }
+
+            table {
+                width: 100%;
+            }
+
+            iframe {
+                height: 250px;
+            }
+
+            input, select, textarea {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="./index.html" target="_blank">Home</a></li>
+        <li><a href="./culture.html" target="_blank">Culture</a></li>
+        <li><a href="./landmark.html" target="_blank">Landmarks</a></li>
+        <li><a href="./cuisine.html" target="_blank">Cuisine</a></li>
+        <li><a href="./contactus.html" target="_blank">Contact Us</a></li>
+    </ul>
+</nav>
+
+<div class="gallery">
+    <h2>Contact Us</h2>
+    <p>Please fill out the form below for any inquiry or to register as a student.</p>
+    <h3>Student Registration Form</h3>
+</div>
+
+<form action="">
+    <table cellspacing="10">
+        <tr>
+            <td>First Name:</td>
+            <td><input type="text" placeholder="Enter your First Name" /></td>
+        </tr>
+        <tr>
+            <td>Password:</td>
+            <td><input type="number" pattern="[0-9]{6}" /></td>
+        </tr>
+        <tr>
+            <td>Gender:</td>
+            <td>
+                <input type="radio" name="Gender" value="male" /> Male
+                <input type="radio" name="Gender" value="female" /> Female
+            </td>
+        </tr>
+        <tr>
+            <td>State:</td>
+            <td>
+                <select>
+                    <option selected disabled>Select your state</option>
+                    <option>Gujarat</option>
+                    <option>Maharashtra</option>
+                    <option>Rajasthan</option>
+                    <option>Delhi</option>
+                    <option>Odisha</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Upload your Resume:</td>
+            <td><input type="file" /></td>
+        </tr>
+        <tr>
+            <td>Address:</td>
+            <td><textarea placeholder="Enter your full address"></textarea></td>
+        </tr>
+        <tr>
+            <td>Date of Birth:</td>
+            <td><input type="date" /></td>
+        </tr>
+        <tr>
+            <td>Preferred Interview Time:</td>
+            <td><input type="time" /></td>
+        </tr>
+        <tr>
+            <td>Marks:</td>
+            <td><input type="number" /></td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <input type="submit" /> <button type="reset">Reset</button>
+            </td>
+        </tr>
+    </table>
+</form>
+
+<div class="gallery">
+    <h3>More Information</h3>
+    <p>Explore Government Job opportunities on the official OJAS website:</p>
+    <iframe src="https://ojas.gujarat.gov.in/" frameborder="0"></iframe>
+</div>
+
+<footer>
+    <p><a href="./index.html">&larr; Back To Home</a></p>
+    <i>Contact us at <a href="./contactus.html">info@incredibleindia.com</a></i>
+    <p>&copy; 2025 Incredible India Project</p>
+</footer>
+
+</body>
+</html>

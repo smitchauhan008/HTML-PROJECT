@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landmark</title>
+    <style>
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:whitesmoke;
+    color:black;
+    background-image: linear-gradient(to bottom, orange, white, green);
+
+}
+nav {
+    background-color: rgb(54, 51, 51);
+    padding: 10px 0;
+    margin: 0px;
+    position: sticky;
+    top: 0px;
+}
+
+nav ul { 
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.5s;
+}
+
+nav ul li a:hover {
+    text-decoration: wavy;
+    background-color: rgb(185, 73, 222);
+    font-size: 20px;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+.main{
+    text-align: center;
+}
+.main img{
+    height: 250px;
+    width: 400px;
+    border-radius: 10px;
+    margin: 10px;
+    box-shadow: 5px 5px 15px rgba(0,0,0.3);
+}
+img {
+        transition: 0.5;
+      }
+      img:hover {
+        animation: zoom 0.5s infinite alternate;
+        z-index: 0;
+      }
+      @keyframes zoom {
+        0% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.05);
+        }
+        100% {
+          transform: scale(1);
+        }
+    }
+.maindiv{
+    display: flex;
+    justify-content:center;
+}
+.maindiv th{
+    background-color: rgb(221, 111, 111);
+}
+.maindiv th:hover{
+    background-color: rgb(237, 109, 130);
+    font-size: 20px;
+}
+td{
+    background-color: rgb(135, 160, 206);
+}
+td:hover{
+    background-color: rgb(245, 195, 195);
+    font-size: 20px;
+}
+.cats,
+.category{
+    background-color:  rgb(134, 90, 90);
+}
+footer {
+    background-color: rgb(48, 46, 46);
+    color: white;
+    text-align: center;
+    padding: 20px 0px;
+    text-decoration: none;
+}
+
+footer a {
+    color: orange;
+    font-weight: 600;
+    transition: 0.5s;
+}
+footer a:hover{
+        text-decoration: line-through;
+        background-color: black;
+        font-size: 20px;
+        transition:0.7s;
+}
+@media screen and (max-width: 768px) {
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 5px 0;
+}
+
+.main {
+    padding: 10px;
+}
+
+.main h2, h3, h5 {
+    font-size: 16px;
+}
+
+.main h2, h3, h5:hover{
+    background-color: rgb(103, 185, 185);
+    border-radius: 10px;
+}
+
+.main img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+}
+
+.maindiv {
+    overflow-x: auto; 
+    display: block;
+    margin: 10px 0;
+}
+
+table {
+    width: 100%;
+    font-size: 14px;
+}
+
+table th, table td {
+    padding: 5px;
+    font-size: 14px;
+}
+
+footer {
+    font-size: 12px;
+    padding: 15px 10px;
+}
+
+footer a {
+    font-size: 14px;
+}
+}
+
+    </style>
+
+</head>
+<body>
+<nav>
+    <ul>
+        <li><a href="./index.html" target="_blank">Home</a></li>
+        <li><a href="./culture.html" target="_blank">Culture</a></li>
+        <li><a href="./landmark.html" target="_blank">Landmarks</a></li>
+        <li><a href="./cuisine.html" target="_blank">Cuisine</a></li>
+        <li><a href="./contectus.html" target="_blank">Contact Us</a></li>
+    </ul>
+</nav>
+    <div class="main">
+        <h2>Famous Landmark In India</h2>
+    <h5>Explore the iconic landmarks that define the heritage and history of india</h5>
+    <h3>Iconic Monuments</h3>
+    <dl>
+        <dt>
+            india is home to some of the most awe-inspiring landmarks in the world these monumants reflect its rich cultural Heritage and historical significance.
+        </dt>
+        <dd>
+                <li><b>Tajmahal:</b> Located in agra.this symbol of iternal love is one of the <span style="background-color: yellow "; >seven wonders of the world</span></li>
+                <li><b>Red fort:</b> A UNESCO World Heritage site in delhi.showcasting mughal Architecture</li>
+                <li><b>Hawa mahal:</b> known as the"place of winds,"this jaypur marvel is famous for its intricate Latticework</li>
+                <li><b>Charminar:</b>an iconoc mosque in Hyderabad and a Masterpiece of Indo-Islamic Architecture</li>
+        </dd>
+    </dl>
+    <img src="./redfort[1].jpg" alt="not found">
+        <p>the Majestic Red Fort in Delhi</p>
+        <h3>Indian States And Capitals</h3>
+        <p>india is a uniun of states,each eith its unique culture and geographical identify. Here's a detailed table listing some indian states,their capitals,and key data: </p>
+        <h5>List of Indian States</h5>
+    </div>
+        <div class="maindiv">
+            <table border="1" cellspacing="0" style="width: 800px;">
+                <tr align="center">
+                    <th rowspan="2">state</th>
+                    <th rowspan="2">capital</th>
+                    <th colspan="2">Area(in Km<sup>2</sup>)</th>
+                    <th rowspan="2">official Language </th>
+                </tr>
+                <tr class="cats">
+                <td style="text-align: center" class="category"><b>Urban</b></td>
+                <td style="text-align: center" class="category"><b>Rular</b></td>
+                </tr>
+                <tr>
+                    <td>Gujarat</td>
+                    <td>Gandhinagar</td>
+                    <td>1,764</td>
+                    <td>185,933</td>
+                    <td>Gujarati</td>
+                </tr>
+                <tr>
+                    <td>Maharashtra</td>
+                    <td>Mumbai</td>
+                    <td>307,713</td>
+                    <td>70,940</td>
+                    <td>Marathi</td>
+                </tr>
+                
+                    <td>Rajasthan</td>
+                    <td>Jaipur</td>
+                    <td>342,239</td>
+                    <td>NA</td>
+                    <td>Hindi</td>
+            <tr>
+                <td colspan="5">Note : Data is indicative and may not represent official Values </td>
+            </tr>
+            </table>
+        </div>
+        <div class="main">
+            <h3>FunFect</h3>
+        <p>Did you know? India has the largest postal network in the world. With over 1,50,000 post offices.Including one located on a floating structure in Dal Lake. Srinagar.</p>
+        <img src="./dal_lake[1].jpg" alt="not found">
+ <p>The Floating post-office in Dal lake,Srinagar</p>
+        </div>
+<footer>
+    <a href="./index.html">&lAarr;Back to Home</a>
+<br>
+<p>Contact us at <i><a href="./contact.html">info@incredibileindia.com</a></i></p>
+<p>&copy; 2025 Incredible India Project. All rights reserved</p>
+</footer>
+</body>
+</html>
